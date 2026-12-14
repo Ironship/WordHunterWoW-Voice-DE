@@ -1,0 +1,8 @@
+*.lua text eol=lf
+*.toc text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.ogg binary
+*.tga binary
+*.png binary
